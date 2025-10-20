@@ -5,23 +5,6 @@ Este proyecto implementa un **backend simulado** para la plataforma de auto-gest
 
 El backend está desarrollado en **Python 3.14 + Flask** y dockerizado para facilitar su despliegue.
 
----
-
-## Estructura del Proyecto
-
-backend/
-├─ app.py # Archivo principal de Flask
-├─ requirements.txt # Dependencias del proyecto
-├─ api/
-│ └─ routes.py # Endpoints de la API
-├─ services/
-│ └─ mock_bss.py # Simulación de datos del cliente
-├─ tests/
-│ └─ test_mock_bss.py # Pruebas unitarias
-└─ Dockerfile # Dockerfile para contenerización
-
-
----
 
 ## Endpoints
 
@@ -44,34 +27,39 @@ Obtiene la información simulada del cliente:
   }
 }
 
-Instalación Local
+```
+---
+
+## Instalación Local
 
 Clonar el repositorio:
 
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/AlexRamirezAbarca/backendTelcoX.git
+
 cd prueba-telcoX/backend
 
-
-Crear y activar el entorno virtual:
+---
+## Crear y activar el entorno virtual:
 
 python -m venv venv
+
 venv\Scripts\activate    # Windows
+
 source venv/bin/activate # Linux/macOS
 
-
-Instalar dependencias:
+---
+## Instalar dependencias:
 
 pip install -r requirements.txt
-
 
 Ejecutar el backend:
 
 python app.py
 
-
 Se expondrá en http://localhost:5000.
 
-Dockerización
+---
+## Dockerización
 
 Construir la imagen:
 
@@ -87,7 +75,8 @@ Verificar que la API está corriendo:
 
 http://localhost:5000/api/customer
 
-Pruebas Unitarias
+---
+## Pruebas Unitarias
 
 Se incluyen pruebas para:
 
@@ -99,7 +88,7 @@ Ejecutar las pruebas:
 
 pytest backend/tests/
 
-Mejora y Escalabilidad
+## Mejora y Escalabilidad
 
 Actualmente los datos son simulados con valores aleatorios.
 
@@ -107,6 +96,8 @@ En producción se integraría con un BSS real o base de datos MySQL.
 
 Se recomienda agregar autenticación, logging y manejo de errores más robusto.
 
-Autor
+---
 
-Alex Ramirez - [Tu GitHub/LinkedIn]
+## Autor
+
+Alex Ramirez 
